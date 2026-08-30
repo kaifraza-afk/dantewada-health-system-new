@@ -1,0 +1,12 @@
+node_modules/
+**/node_modules/
+data/raw/
+mothers dataset/
+screening data/
+.env
+*.log
+*.xlsx
+*.csv
+.ipynb_checkpoints/
+Health Care/
+dantewada-health-system/
